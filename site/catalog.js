@@ -2,10 +2,11 @@
 
 const items = window.iconCatalog;
 const recentCategory = "新着";
-const categories = ["すべて", recentCategory, "操作", "案内", "連絡", "制作", "お店"];
+const categories = ["すべて", recentCategory, "SNS", "操作", "案内", "連絡", "制作", "お店"];
 const backgrounds = { "blue-background": "水色背景", transparent: "透過" };
 const paletteNames = { A: "今の配色", B: "オレンジ寄り", C: "青緑寄り" };
-const initialCategory = new URLSearchParams(location.search).get("view") === "new" ? recentCategory : "すべて";
+const view = new URLSearchParams(location.search).get("view");
+const initialCategory = new Map([["new", recentCategory], ["sns", "SNS"]]).get(view) ?? "すべて";
 const state = { query: "", category: initialCategory, background: "blue-background" };
 
 const search = document.getElementById("search");

@@ -543,168 +543,228 @@ window.iconCatalog = [
         "id": "91-eye-off",
         "name": "非表示",
         "category": "操作",
-        "keywords": "表示を隠す 目 非公開 パスワード 見えない eye off visibility hide",
-        "recent": true
+        "keywords": "表示を隠す 目 非公開 パスワード 見えない eye off visibility hide"
     },
     {
         "id": "92-chevron-right",
         "name": "右へ",
         "category": "操作",
-        "keywords": "右 矢印 次 ページ送り シェブロン chevron right",
-        "recent": true
+        "keywords": "右 矢印 次 ページ送り シェブロン chevron right"
     },
     {
         "id": "93-chevron-left",
         "name": "左へ",
         "category": "操作",
-        "keywords": "左 矢印 前 ページ戻り シェブロン chevron left",
-        "recent": true
+        "keywords": "左 矢印 前 ページ戻り シェブロン chevron left"
     },
     {
         "id": "94-chevron-up",
         "name": "折りたたむ",
         "category": "操作",
-        "keywords": "上 矢印 閉じる 上部 展開 シェブロン fold chevron up",
-        "recent": true
+        "keywords": "上 矢印 閉じる 上部 展開 シェブロン fold chevron up"
     },
     {
         "id": "95-more-vertical",
         "name": "その他・縦",
         "category": "操作",
-        "keywords": "詳細 メニュー 縦三点 オプション ドット ellipsis vertical more",
-        "recent": true
+        "keywords": "詳細 メニュー 縦三点 オプション ドット ellipsis vertical more"
     },
     {
         "id": "96-check-square",
         "name": "チェックボックス",
         "category": "操作",
-        "keywords": "選択 確認 済み フォーム チェック checkbox square check",
-        "recent": true
+        "keywords": "選択 確認 済み フォーム チェック checkbox square check"
     },
     {
         "id": "97-error",
         "name": "エラー",
         "category": "案内",
-        "keywords": "失敗 エラー 閉じる キャンセル エラーメッセージ error circle x",
-        "recent": true
+        "keywords": "失敗 エラー 閉じる キャンセル エラーメッセージ error circle x"
     },
     {
         "id": "98-toggle",
         "name": "切り替え",
         "category": "操作",
-        "keywords": "オン オフ スイッチ 設定 toggle switch",
-        "recent": true
+        "keywords": "オン オフ スイッチ 設定 toggle switch"
     },
     {
         "id": "99-undo",
         "name": "元に戻す",
         "category": "操作",
-        "keywords": "取り消し 戻す 編集 まえ undo undo-2",
-        "recent": true
+        "keywords": "取り消し 戻す 編集 まえ undo undo-2"
     },
     {
         "id": "100-redo",
         "name": "やり直す",
         "category": "操作",
-        "keywords": "取り消しを戻す やりなおし 編集 ステップ redo redo-2",
-        "recent": true
+        "keywords": "取り消しを戻す やりなおし 編集 ステップ redo redo-2"
     },
     {
         "id": "101-paperclip",
         "name": "添付",
         "category": "連絡",
-        "keywords": "添付する 添付ファイル ピン クリップ paperclip attachment",
-        "recent": true
+        "keywords": "添付する 添付ファイル ピン クリップ paperclip attachment"
     },
     {
         "id": "102-clipboard",
         "name": "クリップボード",
         "category": "制作",
-        "keywords": "ボード メモ ペースト 貼り付け clipboard paste",
-        "recent": true
+        "keywords": "ボード メモ ペースト 貼り付け clipboard paste"
     },
     {
         "id": "103-mute",
         "name": "ミュート",
         "category": "操作",
-        "keywords": "無音 消音 音を消す スピーカー mute volume off",
-        "recent": true
+        "keywords": "無音 消音 音を消す スピーカー mute volume off"
     },
     {
         "id": "104-bell-off",
         "name": "通知オフ",
         "category": "連絡",
-        "keywords": "通知停止 おやすみ ベル 消音 bell off notifications off",
-        "recent": true
+        "keywords": "通知停止 おやすみ ベル 消音 bell off notifications off"
     },
     {
         "id": "105-flag",
         "name": "フラグ",
         "category": "案内",
-        "keywords": "旗 目印 報告 マーク flag report",
-        "recent": true
+        "keywords": "旗 目印 報告 マーク flag report"
     },
     {
         "id": "106-ban",
         "name": "禁止",
         "category": "案内",
-        "keywords": "ブロック 不可 やめる 規制 ban slash blocked prohibit",
-        "recent": true
+        "keywords": "ブロック 不可 やめる 規制 ban slash blocked prohibit"
     },
     {
         "id": "107-hourglass",
         "name": "待機",
         "category": "案内",
-        "keywords": "砂時計 待つ 読み込み 残り時間 hourglass wait pending",
-        "recent": true
+        "keywords": "砂時計 待つ 読み込み 残り時間 hourglass wait pending"
     },
     {
         "id": "108-user-add",
         "name": "ユーザー追加",
         "category": "案内",
-        "keywords": "人を追加 招待 アカウント メンバー user add plus person",
-        "recent": true
+        "keywords": "人を追加 招待 アカウント メンバー user add plus person"
     },
     {
         "id": "109-inbox",
         "name": "受信トレイ",
         "category": "連絡",
-        "keywords": "受信 メール トレイ アーカイブ inbox incoming",
-        "recent": true
+        "keywords": "受信 メール トレイ アーカイブ inbox incoming"
     },
     {
         "id": "110-monitor",
         "name": "モニター",
         "category": "制作",
-        "keywords": "デスクトップ 画面 ディスプレイ desktop monitor display",
-        "recent": true
+        "keywords": "デスクトップ 画面 ディスプレイ desktop monitor display"
     },
     {
         "id": "111-power",
         "name": "電源",
         "category": "操作",
-        "keywords": "電源ボタン 起動 オンオフ シャットダウン power on off",
-        "recent": true
+        "keywords": "電源ボタン 起動 オンオフ シャットダウン power on off"
     },
     {
         "id": "112-zoom-in",
         "name": "拡大",
         "category": "操作",
-        "keywords": "ズームイン 拡大表示 虫眼鏡 プラス zoom in magnify",
-        "recent": true
+        "keywords": "ズームイン 拡大表示 虫眼鏡 プラス zoom in magnify"
     },
     {
         "id": "113-zoom-out",
         "name": "縮小",
         "category": "操作",
-        "keywords": "ズームアウト 縮小表示 虫眼鏡 マイナス zoom out",
-        "recent": true
+        "keywords": "ズームアウト 縮小表示 虫眼鏡 マイナス zoom out"
     },
     {
         "id": "114-receipt",
         "name": "レシート",
         "category": "お店",
-        "keywords": "領収書 明細 会計 支払い receipt invoice bill",
+        "keywords": "領収書 明細 会計 支払い receipt invoice bill"
+    },
+    {
+        "id": "115-social-x",
+        "name": "X",
+        "category": "SNS",
+        "keywords": "エックス SNS 投稿 短文 short posts",
+        "recent": true
+    },
+    {
+        "id": "116-social-instagram",
+        "name": "Instagram",
+        "category": "SNS",
+        "keywords": "インスタグラム インスタ SNS 写真 プロフィール photo",
+        "recent": true
+    },
+    {
+        "id": "117-social-youtube",
+        "name": "YouTube",
+        "category": "SNS",
+        "keywords": "ユーチューブ SNS チャンネル 動画 youtube video",
+        "recent": true
+    },
+    {
+        "id": "118-social-line",
+        "name": "LINE",
+        "category": "SNS",
+        "keywords": "ライン SNS 公式アカウント チャット 友だち message chat",
+        "recent": true
+    },
+    {
+        "id": "119-social-tiktok",
+        "name": "TikTok",
+        "category": "SNS",
+        "keywords": "ティックトック SNS 短尺動画 ショート 動画 music short",
+        "recent": true
+    },
+    {
+        "id": "120-social-threads",
+        "name": "Threads",
+        "category": "SNS",
+        "keywords": "スレッズ SNS 返信 会話 スレッド posts",
+        "recent": true
+    },
+    {
+        "id": "121-social-facebook",
+        "name": "Facebook",
+        "category": "SNS",
+        "keywords": "フェイスブック SNS フェイスブックページ コミュニティ community",
+        "recent": true
+    },
+    {
+        "id": "122-social-bluesky",
+        "name": "Bluesky",
+        "category": "SNS",
+        "keywords": "ブルースカイ SNS 空 投稿 blue sky kite",
+        "recent": true
+    },
+    {
+        "id": "123-social-note",
+        "name": "note",
+        "category": "SNS",
+        "keywords": "ノート SNS 記事 文章 執筆 ブログ note articles",
+        "recent": true
+    },
+    {
+        "id": "124-social-pinterest",
+        "name": "Pinterest",
+        "category": "SNS",
+        "keywords": "ピンタレスト SNS ピン ボード ムードボード pin board",
+        "recent": true
+    },
+    {
+        "id": "125-social-discord",
+        "name": "Discord",
+        "category": "SNS",
+        "keywords": "ディスコード SNS コミュニティ ボイスチャット サーバー voice chat",
+        "recent": true
+    },
+    {
+        "id": "126-social-linkedin",
+        "name": "LinkedIn",
+        "category": "SNS",
+        "keywords": "リンクトイン SNS ビジネス 仕事 プロフィール business profile",
         "recent": true
     }
 ];
