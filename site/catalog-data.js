@@ -286,5 +286,131 @@ window.iconCatalog = [
         "name": "表示・プレビュー",
         "category": "操作",
         "keywords": "見る 閲覧 目"
+    },
+    {
+        "id": "49-refresh",
+        "name": "更新",
+        "category": "操作",
+        "keywords": "リロード 再読み込み 回転 同期 refresh reload sync",
+        "recent": true
+    },
+    {
+        "id": "50-copy",
+        "name": "コピー",
+        "category": "操作",
+        "keywords": "複製 コピペ 二重 copy duplicate",
+        "recent": true
+    },
+    {
+        "id": "51-sliders",
+        "name": "調整",
+        "category": "操作",
+        "keywords": "スライダー 設定 音量 絞る sliders adjust",
+        "recent": true
+    },
+    {
+        "id": "52-more",
+        "name": "その他",
+        "category": "操作",
+        "keywords": "三点 オプション 詳細 続き more ellipsis",
+        "recent": true
+    },
+    {
+        "id": "53-list-view",
+        "name": "リスト表示",
+        "category": "操作",
+        "keywords": "一覧 箇条書き リスト 表示 list bullets",
+        "recent": true
+    },
+    {
+        "id": "54-sort",
+        "name": "並び替え",
+        "category": "操作",
+        "keywords": "ソート 昇順 降順 順番 矢印 sort order",
+        "recent": true
+    },
+    {
+        "id": "55-document",
+        "name": "書類",
+        "category": "制作",
+        "keywords": "ファイル テキスト 資料 書類 文書 file document",
+        "recent": true
+    },
+    {
+        "id": "56-clock",
+        "name": "時計",
+        "category": "案内",
+        "keywords": "時刻 時間 履歴 営業時間 clock time",
+        "recent": true
+    },
+    {
+        "id": "57-play",
+        "name": "再生",
+        "category": "操作",
+        "keywords": "動画 音楽 プレイ 視聴 play",
+        "recent": true
+    },
+    {
+        "id": "58-pause",
+        "name": "一時停止",
+        "category": "操作",
+        "keywords": "動画 音楽 ポーズ 停止 pause",
+        "recent": true
+    },
+    {
+        "id": "59-open-book",
+        "name": "本・ガイド",
+        "category": "案内",
+        "keywords": "読み物 説明書 マニュアル 使い方 book guide",
+        "recent": true
+    },
+    {
+        "id": "60-team",
+        "name": "チーム",
+        "category": "案内",
+        "keywords": "人物 人 ふたり グループ メンバー ユーザー team users people",
+        "recent": true
+    },
+    {
+        "id": "61-shield-check",
+        "name": "保護・認証",
+        "category": "案内",
+        "keywords": "安全 シールド 盾 セキュリティ プライバシー shield security verified",
+        "recent": true
+    },
+    {
+        "id": "62-bar-chart",
+        "name": "棒グラフ",
+        "category": "制作",
+        "keywords": "データ 分析 統計 レポート 成長 グラフ chart stats analytics",
+        "recent": true
+    },
+    {
+        "id": "63-cloud",
+        "name": "クラウド",
+        "category": "案内",
+        "keywords": "雲 ストレージ バックアップ オンライン cloud storage",
+        "recent": true
+    },
+    {
+        "id": "64-package",
+        "name": "荷物・箱",
+        "category": "お店",
+        "keywords": "段ボール 梱包 配送 注文 宅配 箱 package box parcel",
+        "recent": true
+    },
+    {
+        "id": "65-truck",
+        "name": "配送トラック",
+        "category": "お店",
+        "keywords": "配送 発送 宅配便 荷物 送料 車 truck shipping delivery",
+        "recent": true
+    },
+    {
+        "id": "66-headphones",
+        "name": "ヘッドホン",
+        "category": "連絡",
+        "keywords": "イヤホン オーディオ 音楽 サポート 通話 headphones headset audio",
+        "recent": true
     }
 ];

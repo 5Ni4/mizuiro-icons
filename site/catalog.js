@@ -1,10 +1,12 @@
 "use strict";
 
 const items = window.iconCatalog;
-const categories = ["すべて", "操作", "案内", "連絡", "制作", "お店"];
+const recentCategory = "新着";
+const categories = ["すべて", recentCategory, "操作", "案内", "連絡", "制作", "お店"];
 const backgrounds = { "blue-background": "水色背景", transparent: "透過" };
 const paletteNames = { A: "今の配色", B: "オレンジ寄り", C: "青緑寄り" };
-const state = { query: "", category: "すべて", background: "blue-background" };
+const initialCategory = new URLSearchParams(location.search).get("view") === "new" ? recentCategory : "すべて";
+const state = { query: "", category: initialCategory, background: "blue-background" };
 
 const search = document.getElementById("search");
 const filter = document.getElementById("categories");
@@ -73,8 +75,10 @@ function render() {
     const parts = normalized(state.query).split(/\s+/u).filter(Boolean);
     const visible = items.filter((item) => {
         const text = normalized([item.name, item.id, item.category, item.keywords].join(" "));
-        return (state.category === "すべて" || item.category === state.category)
-            && parts.every((keyword) => text.includes(keyword));
+        const matchesCategory = state.category === recentCategory
+            ? item.recent === true
+            : state.category === "すべて" || item.category === state.category;
+        return matchesCategory && parts.every((keyword) => text.includes(keyword));
     });
     results.textContent = visible.length + "種類";
     empty.hidden = visible.length > 0;
