@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>水色のアイコン</title>
+    <meta name="description" content="水色と切り絵のアイコン48種類。A・B・Cの配色から、透過PNGと水色背景PNGを選んでダウンロード。">
+    <meta name="theme-color" content="#faf5e9">
+    <link rel="icon" href="assets/thumbs/32-star-A.webp" type="image/webp">
+    <link rel="stylesheet" href="styles.css">
+    <script src="catalog-data.js" defer></script>
+    <script src="catalog.js" defer></script>
+</head>
+<body>
+    <a class="skip" href="#catalog">一覧へ移動</a>
+    <header class="site-header wrap" id="top">
+        <a class="mark" href="#top" aria-label="水色のアイコン トップ">
+            <img src="assets/thumbs/32-star-A.webp" width="35" height="35" alt="">
+            <span>MIZUIRO</span>
+        </a>
+        <a class="all-download button" id="all-download"
+           href="https://github.com/5Ni4/mizuiro-icons/releases/latest/download/mizuiro-icons-48.zip">
+            全PNGをダウンロード <span aria-hidden="true">↓</span>
+        </a>
+    </header>
+    <main class="wrap">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <h1 id="hero-title">水色の<br>アイコン</h1>
+                <p>切り絵のような48種類。<br>好きな配色と背景を選べるPNG素材。</p>
+                <a class="button hero-action" href="#catalog">アイコンを探す <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+                <div class="hero-tile hero-shop"><img src="assets/thumbs/11-shop-A.webp" width="320" height="320" alt=""></div>
+                <div class="hero-tile hero-rocket"><img src="assets/thumbs/01-paper-plane-B.webp" width="320" height="320" alt=""></div>
+                <div class="hero-tile hero-camera"><img src="assets/thumbs/06-camera-C.webp" width="320" height="320" alt=""></div>
+                <img class="hero-star" src="assets/thumbs/32-star-A.webp" width="320" height="320" alt="">
+            </div>
+        </section>
+
+        <section class="catalog" id="catalog" aria-labelledby="catalog-title">
+            <div class="section-heading">
+                <div>
+                    <h2 id="catalog-title">アイコン一覧</h2>
+                    <p class="count" id="result-count" role="status"></p>
+                </div>
+                <fieldset class="toggle">
+                    <legend>背景</legend>
+                    <div class="options">
+                        <label><input type="radio" name="background" value="blue-background" checked><span>水色</span></label>
+                        <label><input type="radio" name="background" value="transparent"><span>透過</span></label>
+                    </div>
+                </fieldset>
+            </div>
+            <div class="filters">
+                <label class="search">
+                    <img src="assets/thumbs/09-search-A.webp" width="30" height="30" alt="">
+                    <span class="sr-only">アイコン名・用途で検索</span>
+                    <input id="search" type="search" placeholder="アイコン名・用途で検索" autocomplete="off">
+                </label>
+                <div class="categories" id="categories" aria-label="用途で絞り込み"></div>
+            </div>
+            <p class="no-results" id="no-results" hidden>一致するアイコンがありません。</p>
+            <div class="grid" id="icon-grid"></div>
+            <noscript><p>アイコンの検索と配色の選択にはJavaScriptを有効にしてください。</p></noscript>
+        </section>
+    </main>
+
+    <footer class="wrap site-footer">
+        <span>MIZUIRO</span>
+        <a href="#top">先頭へ <span aria-hidden="true">↑</span></a>
+    </footer>
+
+    <dialog id="details" class="detail" aria-labelledby="detail-title">
+        <form method="dialog" class="close-form"><button type="submit" class="close-button" aria-label="閉じる">×</button></form>
+        <div class="detail-image" id="detail-image">
+            <img id="detail-art" width="320" height="320" alt="">
+        </div>
+        <div class="detail-copy">
+            <h2 id="detail-title"></h2>
+            <p class="resolution">PNG · 1,254 × 1,254 px</p>
+            <fieldset class="toggle detail-toggle">
+                <legend>配色</legend>
+                <div class="options">
+                    <label><input type="radio" name="detail-color" value="A"><span>A</span></label>
+                    <label><input type="radio" name="detail-color" value="B"><span>B</span></label>
+                    <label><input type="radio" name="detail-color" value="C"><span>C</span></label>
+                </div>
+            </fieldset>
+            <fieldset class="toggle detail-toggle">
+                <legend>背景</legend>
+                <div class="options">
+                    <label><input type="radio" name="detail-background" value="blue-background"><span>水色</span></label>
+                    <label><input type="radio" name="detail-background" value="transparent"><span>透過</span></label>
+                </div>
+            </fieldset>
+            <a class="button download" id="detail-download" download>PNGをダウンロード <span aria-hidden="true">↓</span></a>
+        </div>
+    </dialog>
+</body>
+</html>
