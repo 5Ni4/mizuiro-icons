@@ -291,126 +291,276 @@ window.iconCatalog = [
         "id": "49-refresh",
         "name": "更新",
         "category": "操作",
-        "keywords": "リロード 再読み込み 回転 同期 refresh reload sync",
-        "recent": true
+        "keywords": "リロード 再読み込み 回転 同期 refresh reload sync"
     },
     {
         "id": "50-copy",
         "name": "コピー",
         "category": "操作",
-        "keywords": "複製 コピペ 二重 copy duplicate",
-        "recent": true
+        "keywords": "複製 コピペ 二重 copy duplicate"
     },
     {
         "id": "51-sliders",
         "name": "調整",
         "category": "操作",
-        "keywords": "スライダー 設定 音量 絞る sliders adjust",
-        "recent": true
+        "keywords": "スライダー 設定 音量 絞る sliders adjust"
     },
     {
         "id": "52-more",
         "name": "その他",
         "category": "操作",
-        "keywords": "三点 オプション 詳細 続き more ellipsis",
-        "recent": true
+        "keywords": "三点 オプション 詳細 続き more ellipsis"
     },
     {
         "id": "53-list-view",
         "name": "リスト表示",
         "category": "操作",
-        "keywords": "一覧 箇条書き リスト 表示 list bullets",
-        "recent": true
+        "keywords": "一覧 箇条書き リスト 表示 list bullets"
     },
     {
         "id": "54-sort",
         "name": "並び替え",
         "category": "操作",
-        "keywords": "ソート 昇順 降順 順番 矢印 sort order",
-        "recent": true
+        "keywords": "ソート 昇順 降順 順番 矢印 sort order"
     },
     {
         "id": "55-document",
         "name": "書類",
         "category": "制作",
-        "keywords": "ファイル テキスト 資料 書類 文書 file document",
-        "recent": true
+        "keywords": "ファイル テキスト 資料 書類 文書 file document"
     },
     {
         "id": "56-clock",
         "name": "時計",
         "category": "案内",
-        "keywords": "時刻 時間 履歴 営業時間 clock time",
-        "recent": true
+        "keywords": "時刻 時間 履歴 営業時間 clock time"
     },
     {
         "id": "57-play",
         "name": "再生",
         "category": "操作",
-        "keywords": "動画 音楽 プレイ 視聴 play",
-        "recent": true
+        "keywords": "動画 音楽 プレイ 視聴 play"
     },
     {
         "id": "58-pause",
         "name": "一時停止",
         "category": "操作",
-        "keywords": "動画 音楽 ポーズ 停止 pause",
-        "recent": true
+        "keywords": "動画 音楽 ポーズ 停止 pause"
     },
     {
         "id": "59-open-book",
         "name": "本・ガイド",
         "category": "案内",
-        "keywords": "読み物 説明書 マニュアル 使い方 book guide",
-        "recent": true
+        "keywords": "読み物 説明書 マニュアル 使い方 book guide"
     },
     {
         "id": "60-team",
         "name": "チーム",
         "category": "案内",
-        "keywords": "人物 人 ふたり グループ メンバー ユーザー team users people",
-        "recent": true
+        "keywords": "人物 人 ふたり グループ メンバー ユーザー team users people"
     },
     {
         "id": "61-shield-check",
         "name": "保護・認証",
         "category": "案内",
-        "keywords": "安全 シールド 盾 セキュリティ プライバシー shield security verified",
-        "recent": true
+        "keywords": "安全 シールド 盾 セキュリティ プライバシー shield security verified"
     },
     {
         "id": "62-bar-chart",
         "name": "棒グラフ",
         "category": "制作",
-        "keywords": "データ 分析 統計 レポート 成長 グラフ chart stats analytics",
-        "recent": true
+        "keywords": "データ 分析 統計 レポート 成長 グラフ chart stats analytics"
     },
     {
         "id": "63-cloud",
         "name": "クラウド",
         "category": "案内",
-        "keywords": "雲 ストレージ バックアップ オンライン cloud storage",
-        "recent": true
+        "keywords": "雲 ストレージ バックアップ オンライン cloud storage"
     },
     {
         "id": "64-package",
         "name": "荷物・箱",
         "category": "お店",
-        "keywords": "段ボール 梱包 配送 注文 宅配 箱 package box parcel",
-        "recent": true
+        "keywords": "段ボール 梱包 配送 注文 宅配 箱 package box parcel"
     },
     {
         "id": "65-truck",
         "name": "配送トラック",
         "category": "お店",
-        "keywords": "配送 発送 宅配便 荷物 送料 車 truck shipping delivery",
-        "recent": true
+        "keywords": "配送 発送 宅配便 荷物 送料 車 truck shipping delivery"
     },
     {
         "id": "66-headphones",
         "name": "ヘッドホン",
         "category": "連絡",
-        "keywords": "イヤホン オーディオ 音楽 サポート 通話 headphones headset audio",
+        "keywords": "イヤホン オーディオ 音楽 サポート 通話 headphones headset audio"
+    },
+    {
+        "id": "67-back",
+        "name": "戻る",
+        "category": "操作",
+        "keywords": "左 矢印 前へ バック back arrow left",
+        "recent": true
+    },
+    {
+        "id": "68-minus",
+        "name": "減らす",
+        "category": "操作",
+        "keywords": "マイナス 減少 削減 引く minus remove subtract",
+        "recent": true
+    },
+    {
+        "id": "69-maximize",
+        "name": "全画面",
+        "category": "操作",
+        "keywords": "拡大 フルスクリーン 最大化 maximize fullscreen expand",
+        "recent": true
+    },
+    {
+        "id": "70-history",
+        "name": "履歴",
+        "category": "案内",
+        "keywords": "最近 最近使った 時計 時間 過去 history recent",
+        "recent": true
+    },
+    {
+        "id": "71-sign-in",
+        "name": "サインイン",
+        "category": "案内",
+        "keywords": "ログイン 入る 入口 アカウント login sign in",
+        "recent": true
+    },
+    {
+        "id": "72-sign-out",
+        "name": "サインアウト",
+        "category": "案内",
+        "keywords": "ログアウト 出る 退出 アカウント logout sign out",
+        "recent": true
+    },
+    {
+        "id": "73-print",
+        "name": "印刷",
+        "category": "制作",
+        "keywords": "プリンター 紙 プリント print printer",
+        "recent": true
+    },
+    {
+        "id": "74-save",
+        "name": "保存",
+        "category": "操作",
+        "keywords": "保存先 フロッピー 上書き セーブ save disk",
+        "recent": true
+    },
+    {
+        "id": "75-video-camera",
+        "name": "動画カメラ",
+        "category": "制作",
+        "keywords": "ビデオ 録画 映画 カメラ video camcorder recording",
+        "recent": true
+    },
+    {
+        "id": "76-microphone",
+        "name": "マイク",
+        "category": "連絡",
+        "keywords": "音声 録音 通話 ラジオ microphone mic",
+        "recent": true
+    },
+    {
+        "id": "77-volume",
+        "name": "音量",
+        "category": "操作",
+        "keywords": "スピーカー オーディオ サウンド volume speaker sound",
+        "recent": true
+    },
+    {
+        "id": "78-music",
+        "name": "音楽",
+        "category": "制作",
+        "keywords": "音符 曲 サウンド オーディオ music note audio",
+        "recent": true
+    },
+    {
+        "id": "79-sun",
+        "name": "ライトモード",
+        "category": "操作",
+        "keywords": "太陽 日中 明るい テーマ sun light mode",
+        "recent": true
+    },
+    {
+        "id": "80-moon",
+        "name": "ダークモード",
+        "category": "操作",
+        "keywords": "月 夜 暗い テーマ moon dark mode",
+        "recent": true
+    },
+    {
+        "id": "81-sparkles",
+        "name": "きらめき",
+        "category": "制作",
+        "keywords": "光 キラキラ 演出 効果 sparkle sparkles shine",
+        "recent": true
+    },
+    {
+        "id": "82-compass",
+        "name": "コンパス",
+        "category": "案内",
+        "keywords": "方角 地図 方向 ナビゲーション 針 compass navigation",
+        "recent": true
+    },
+    {
+        "id": "83-pointer",
+        "name": "カーソル",
+        "category": "操作",
+        "keywords": "クリック ポインター 選択 マウス 矢印 cursor pointer",
+        "recent": true
+    },
+    {
+        "id": "84-smartphone",
+        "name": "スマートフォン",
+        "category": "制作",
+        "keywords": "スマホ 携帯 モバイル 電話 smartphone mobile phone",
+        "recent": true
+    },
+    {
+        "id": "85-keyboard",
+        "name": "キーボード",
+        "category": "制作",
+        "keywords": "入力 タイプ パソコン ショートカット keyboard type",
+        "recent": true
+    },
+    {
+        "id": "86-ticket",
+        "name": "チケット・クーポン",
+        "category": "お店",
+        "keywords": "券 割引 入場券 予約 ticket coupon discount",
+        "recent": true
+    },
+    {
+        "id": "87-wallet",
+        "name": "ウォレット",
+        "category": "お店",
+        "keywords": "財布 支払い お金 ウォレット wallet money",
+        "recent": true
+    },
+    {
+        "id": "88-shopping-bag",
+        "name": "買い物袋",
+        "category": "お店",
+        "keywords": "ショッピング バッグ 袋 買い物 bag shopping",
+        "recent": true
+    },
+    {
+        "id": "89-warning",
+        "name": "注意",
+        "category": "案内",
+        "keywords": "警告 アラート 三角 注意事項 warning alert",
+        "recent": true
+    },
+    {
+        "id": "90-wifi",
+        "name": "Wi-Fi",
+        "category": "案内",
+        "keywords": "ワイファイ 接続 通信 電波 ネット wifi wireless internet",
         "recent": true
     }
 ];
