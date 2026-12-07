@@ -399,168 +399,312 @@ window.iconCatalog = [
         "id": "67-back",
         "name": "戻る",
         "category": "操作",
-        "keywords": "左 矢印 前へ バック back arrow left",
-        "recent": true
+        "keywords": "左 矢印 前へ バック back arrow left"
     },
     {
         "id": "68-minus",
         "name": "減らす",
         "category": "操作",
-        "keywords": "マイナス 減少 削減 引く minus remove subtract",
-        "recent": true
+        "keywords": "マイナス 減少 削減 引く minus remove subtract"
     },
     {
         "id": "69-maximize",
         "name": "全画面",
         "category": "操作",
-        "keywords": "拡大 フルスクリーン 最大化 maximize fullscreen expand",
-        "recent": true
+        "keywords": "拡大 フルスクリーン 最大化 maximize fullscreen expand"
     },
     {
         "id": "70-history",
         "name": "履歴",
         "category": "案内",
-        "keywords": "最近 最近使った 時計 時間 過去 history recent",
-        "recent": true
+        "keywords": "最近 最近使った 時計 時間 過去 history recent"
     },
     {
         "id": "71-sign-in",
         "name": "サインイン",
         "category": "案内",
-        "keywords": "ログイン 入る 入口 アカウント login sign in",
-        "recent": true
+        "keywords": "ログイン 入る 入口 アカウント login sign in"
     },
     {
         "id": "72-sign-out",
         "name": "サインアウト",
         "category": "案内",
-        "keywords": "ログアウト 出る 退出 アカウント logout sign out",
-        "recent": true
+        "keywords": "ログアウト 出る 退出 アカウント logout sign out"
     },
     {
         "id": "73-print",
         "name": "印刷",
         "category": "制作",
-        "keywords": "プリンター 紙 プリント print printer",
-        "recent": true
+        "keywords": "プリンター 紙 プリント print printer"
     },
     {
         "id": "74-save",
         "name": "保存",
         "category": "操作",
-        "keywords": "保存先 フロッピー 上書き セーブ save disk",
-        "recent": true
+        "keywords": "保存先 フロッピー 上書き セーブ save disk"
     },
     {
         "id": "75-video-camera",
         "name": "動画カメラ",
         "category": "制作",
-        "keywords": "ビデオ 録画 映画 カメラ video camcorder recording",
-        "recent": true
+        "keywords": "ビデオ 録画 映画 カメラ video camcorder recording"
     },
     {
         "id": "76-microphone",
         "name": "マイク",
         "category": "連絡",
-        "keywords": "音声 録音 通話 ラジオ microphone mic",
-        "recent": true
+        "keywords": "音声 録音 通話 ラジオ microphone mic"
     },
     {
         "id": "77-volume",
         "name": "音量",
         "category": "操作",
-        "keywords": "スピーカー オーディオ サウンド volume speaker sound",
-        "recent": true
+        "keywords": "スピーカー オーディオ サウンド volume speaker sound"
     },
     {
         "id": "78-music",
         "name": "音楽",
         "category": "制作",
-        "keywords": "音符 曲 サウンド オーディオ music note audio",
-        "recent": true
+        "keywords": "音符 曲 サウンド オーディオ music note audio"
     },
     {
         "id": "79-sun",
         "name": "ライトモード",
         "category": "操作",
-        "keywords": "太陽 日中 明るい テーマ sun light mode",
-        "recent": true
+        "keywords": "太陽 日中 明るい テーマ sun light mode"
     },
     {
         "id": "80-moon",
         "name": "ダークモード",
         "category": "操作",
-        "keywords": "月 夜 暗い テーマ moon dark mode",
-        "recent": true
+        "keywords": "月 夜 暗い テーマ moon dark mode"
     },
     {
         "id": "81-sparkles",
         "name": "きらめき",
         "category": "制作",
-        "keywords": "光 キラキラ 演出 効果 sparkle sparkles shine",
-        "recent": true
+        "keywords": "光 キラキラ 演出 効果 sparkle sparkles shine"
     },
     {
         "id": "82-compass",
         "name": "コンパス",
         "category": "案内",
-        "keywords": "方角 地図 方向 ナビゲーション 針 compass navigation",
-        "recent": true
+        "keywords": "方角 地図 方向 ナビゲーション 針 compass navigation"
     },
     {
         "id": "83-pointer",
         "name": "カーソル",
         "category": "操作",
-        "keywords": "クリック ポインター 選択 マウス 矢印 cursor pointer",
-        "recent": true
+        "keywords": "クリック ポインター 選択 マウス 矢印 cursor pointer"
     },
     {
         "id": "84-smartphone",
         "name": "スマートフォン",
         "category": "制作",
-        "keywords": "スマホ 携帯 モバイル 電話 smartphone mobile phone",
-        "recent": true
+        "keywords": "スマホ 携帯 モバイル 電話 smartphone mobile phone"
     },
     {
         "id": "85-keyboard",
         "name": "キーボード",
         "category": "制作",
-        "keywords": "入力 タイプ パソコン ショートカット keyboard type",
-        "recent": true
+        "keywords": "入力 タイプ パソコン ショートカット keyboard type"
     },
     {
         "id": "86-ticket",
         "name": "チケット・クーポン",
         "category": "お店",
-        "keywords": "券 割引 入場券 予約 ticket coupon discount",
-        "recent": true
+        "keywords": "券 割引 入場券 予約 ticket coupon discount"
     },
     {
         "id": "87-wallet",
         "name": "ウォレット",
         "category": "お店",
-        "keywords": "財布 支払い お金 ウォレット wallet money",
-        "recent": true
+        "keywords": "財布 支払い お金 ウォレット wallet money"
     },
     {
         "id": "88-shopping-bag",
         "name": "買い物袋",
         "category": "お店",
-        "keywords": "ショッピング バッグ 袋 買い物 bag shopping",
-        "recent": true
+        "keywords": "ショッピング バッグ 袋 買い物 bag shopping"
     },
     {
         "id": "89-warning",
         "name": "注意",
         "category": "案内",
-        "keywords": "警告 アラート 三角 注意事項 warning alert",
-        "recent": true
+        "keywords": "警告 アラート 三角 注意事項 warning alert"
     },
     {
         "id": "90-wifi",
         "name": "Wi-Fi",
         "category": "案内",
-        "keywords": "ワイファイ 接続 通信 電波 ネット wifi wireless internet",
+        "keywords": "ワイファイ 接続 通信 電波 ネット wifi wireless internet"
+    },
+    {
+        "id": "91-eye-off",
+        "name": "非表示",
+        "category": "操作",
+        "keywords": "表示を隠す 目 非公開 パスワード 見えない eye off visibility hide",
+        "recent": true
+    },
+    {
+        "id": "92-chevron-right",
+        "name": "右へ",
+        "category": "操作",
+        "keywords": "右 矢印 次 ページ送り シェブロン chevron right",
+        "recent": true
+    },
+    {
+        "id": "93-chevron-left",
+        "name": "左へ",
+        "category": "操作",
+        "keywords": "左 矢印 前 ページ戻り シェブロン chevron left",
+        "recent": true
+    },
+    {
+        "id": "94-chevron-up",
+        "name": "折りたたむ",
+        "category": "操作",
+        "keywords": "上 矢印 閉じる 上部 展開 シェブロン fold chevron up",
+        "recent": true
+    },
+    {
+        "id": "95-more-vertical",
+        "name": "その他・縦",
+        "category": "操作",
+        "keywords": "詳細 メニュー 縦三点 オプション ドット ellipsis vertical more",
+        "recent": true
+    },
+    {
+        "id": "96-check-square",
+        "name": "チェックボックス",
+        "category": "操作",
+        "keywords": "選択 確認 済み フォーム チェック checkbox square check",
+        "recent": true
+    },
+    {
+        "id": "97-error",
+        "name": "エラー",
+        "category": "案内",
+        "keywords": "失敗 エラー 閉じる キャンセル エラーメッセージ error circle x",
+        "recent": true
+    },
+    {
+        "id": "98-toggle",
+        "name": "切り替え",
+        "category": "操作",
+        "keywords": "オン オフ スイッチ 設定 toggle switch",
+        "recent": true
+    },
+    {
+        "id": "99-undo",
+        "name": "元に戻す",
+        "category": "操作",
+        "keywords": "取り消し 戻す 編集 まえ undo undo-2",
+        "recent": true
+    },
+    {
+        "id": "100-redo",
+        "name": "やり直す",
+        "category": "操作",
+        "keywords": "取り消しを戻す やりなおし 編集 ステップ redo redo-2",
+        "recent": true
+    },
+    {
+        "id": "101-paperclip",
+        "name": "添付",
+        "category": "連絡",
+        "keywords": "添付する 添付ファイル ピン クリップ paperclip attachment",
+        "recent": true
+    },
+    {
+        "id": "102-clipboard",
+        "name": "クリップボード",
+        "category": "制作",
+        "keywords": "ボード メモ ペースト 貼り付け clipboard paste",
+        "recent": true
+    },
+    {
+        "id": "103-mute",
+        "name": "ミュート",
+        "category": "操作",
+        "keywords": "無音 消音 音を消す スピーカー mute volume off",
+        "recent": true
+    },
+    {
+        "id": "104-bell-off",
+        "name": "通知オフ",
+        "category": "連絡",
+        "keywords": "通知停止 おやすみ ベル 消音 bell off notifications off",
+        "recent": true
+    },
+    {
+        "id": "105-flag",
+        "name": "フラグ",
+        "category": "案内",
+        "keywords": "旗 目印 報告 マーク flag report",
+        "recent": true
+    },
+    {
+        "id": "106-ban",
+        "name": "禁止",
+        "category": "案内",
+        "keywords": "ブロック 不可 やめる 規制 ban slash blocked prohibit",
+        "recent": true
+    },
+    {
+        "id": "107-hourglass",
+        "name": "待機",
+        "category": "案内",
+        "keywords": "砂時計 待つ 読み込み 残り時間 hourglass wait pending",
+        "recent": true
+    },
+    {
+        "id": "108-user-add",
+        "name": "ユーザー追加",
+        "category": "案内",
+        "keywords": "人を追加 招待 アカウント メンバー user add plus person",
+        "recent": true
+    },
+    {
+        "id": "109-inbox",
+        "name": "受信トレイ",
+        "category": "連絡",
+        "keywords": "受信 メール トレイ アーカイブ inbox incoming",
+        "recent": true
+    },
+    {
+        "id": "110-monitor",
+        "name": "モニター",
+        "category": "制作",
+        "keywords": "デスクトップ 画面 ディスプレイ desktop monitor display",
+        "recent": true
+    },
+    {
+        "id": "111-power",
+        "name": "電源",
+        "category": "操作",
+        "keywords": "電源ボタン 起動 オンオフ シャットダウン power on off",
+        "recent": true
+    },
+    {
+        "id": "112-zoom-in",
+        "name": "拡大",
+        "category": "操作",
+        "keywords": "ズームイン 拡大表示 虫眼鏡 プラス zoom in magnify",
+        "recent": true
+    },
+    {
+        "id": "113-zoom-out",
+        "name": "縮小",
+        "category": "操作",
+        "keywords": "ズームアウト 縮小表示 虫眼鏡 マイナス zoom out",
+        "recent": true
+    },
+    {
+        "id": "114-receipt",
+        "name": "レシート",
+        "category": "お店",
+        "keywords": "領収書 明細 会計 支払い receipt invoice bill",
         "recent": true
     }
 ];

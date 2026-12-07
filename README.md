@@ -1,6 +1,6 @@
 # 524のアイコン
 
-90種類の切り絵風アイコンをA・B・Cの3配色で選べるカタログです。各PNGは1,254 × 1,254 pxで、透過と水色背景（#3FBAD4）があります。
+114種類の切り絵風アイコンをA・B・Cの3配色で選べるカタログです。各PNGは1,254 × 1,254 pxで、透過と水色背景（#3FBAD4）があります。
 
 - [公開カタログ](https://5ni4.github.io/mizuiro-icons/)
 - [新着24種類](https://5ni4.github.io/mizuiro-icons/?view=new#catalog)
