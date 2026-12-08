@@ -195,7 +195,7 @@ window.iconCatalog = [
         "id": "33-share",
         "name": "共有",
         "category": "連絡",
-        "keywords": "シェア 送る SNS"
+        "keywords": "シェア 送る 共有"
     },
     {
         "id": "34-download",
@@ -684,87 +684,87 @@ window.iconCatalog = [
         "keywords": "領収書 明細 会計 支払い receipt invoice bill"
     },
     {
-        "id": "115-social-x",
-        "name": "X",
-        "category": "SNS",
-        "keywords": "エックス SNS 投稿 短文 short posts",
+        "id": "115-short-post",
+        "name": "短文投稿",
+        "category": "メディア",
+        "keywords": "投稿 ハッシュタグ 短文 コメント short post",
         "recent": true
     },
     {
-        "id": "116-social-instagram",
-        "name": "Instagram",
-        "category": "SNS",
-        "keywords": "インスタグラム インスタ SNS 写真 プロフィール photo",
+        "id": "116-photo-gallery",
+        "name": "写真",
+        "category": "メディア",
+        "keywords": "写真 画像 アルバム ギャラリー 写真カード photo gallery",
         "recent": true
     },
     {
-        "id": "117-social-youtube",
-        "name": "YouTube",
-        "category": "SNS",
-        "keywords": "ユーチューブ SNS チャンネル 動画 youtube video",
+        "id": "117-video-player",
+        "name": "動画",
+        "category": "メディア",
+        "keywords": "動画 再生 映像 ビデオ video player",
         "recent": true
     },
     {
-        "id": "118-social-line",
-        "name": "LINE",
-        "category": "SNS",
-        "keywords": "ライン SNS 公式アカウント チャット 友だち message chat",
+        "id": "118-message-bubbles",
+        "name": "メッセージ",
+        "category": "メディア",
+        "keywords": "メッセージ 吹き出し 会話 チャット message",
         "recent": true
     },
     {
-        "id": "119-social-tiktok",
-        "name": "TikTok",
-        "category": "SNS",
-        "keywords": "ティックトック SNS 短尺動画 ショート 動画 music short",
+        "id": "119-music-video",
+        "name": "音楽・ショート動画",
+        "category": "メディア",
+        "keywords": "音楽 音符 曲 短尺動画 ショート動画 music short video",
         "recent": true
     },
     {
-        "id": "120-social-threads",
-        "name": "Threads",
-        "category": "SNS",
-        "keywords": "スレッズ SNS 返信 会話 スレッド posts",
+        "id": "120-reply-thread",
+        "name": "返信スレッド",
+        "category": "メディア",
+        "keywords": "返信 コメント 会話 やりとり 連なり reply thread",
         "recent": true
     },
     {
-        "id": "121-social-facebook",
-        "name": "Facebook",
-        "category": "SNS",
-        "keywords": "フェイスブック SNS フェイスブックページ コミュニティ community",
+        "id": "121-community-cards",
+        "name": "コミュニティ",
+        "category": "メディア",
+        "keywords": "コミュニティ グループ メンバー 紹介カード 交流 community",
         "recent": true
     },
     {
-        "id": "122-social-bluesky",
-        "name": "Bluesky",
-        "category": "SNS",
-        "keywords": "ブルースカイ SNS 空 投稿 blue sky kite",
+        "id": "122-kite",
+        "name": "凧",
+        "category": "メディア",
+        "keywords": "凧 空 雲 屋外 遊び kite sky",
         "recent": true
     },
     {
-        "id": "123-social-note",
-        "name": "note",
-        "category": "SNS",
-        "keywords": "ノート SNS 記事 文章 執筆 ブログ note articles",
+        "id": "123-blog-writing",
+        "name": "記事・ブログ",
+        "category": "メディア",
+        "keywords": "記事 ブログ 文章 ノート 執筆 鉛筆 blog writing",
         "recent": true
     },
     {
-        "id": "124-social-pinterest",
-        "name": "Pinterest",
-        "category": "SNS",
-        "keywords": "ピンタレスト SNS ピン ボード ムードボード pin board",
+        "id": "124-pinned-note",
+        "name": "ピン留め",
+        "category": "メディア",
+        "keywords": "ピン留め ピン 掲示板 貼り紙 メモ pin board",
         "recent": true
     },
     {
-        "id": "125-social-discord",
-        "name": "Discord",
-        "category": "SNS",
-        "keywords": "ディスコード SNS コミュニティ ボイスチャット サーバー voice chat",
+        "id": "125-voice-chat",
+        "name": "音声チャット",
+        "category": "メディア",
+        "keywords": "音声チャット 通話 ヘッドフォン 会話 voice chat",
         "recent": true
     },
     {
-        "id": "126-social-linkedin",
-        "name": "LinkedIn",
-        "category": "SNS",
-        "keywords": "リンクトイン SNS ビジネス 仕事 プロフィール business profile",
+        "id": "126-work-profile",
+        "name": "仕事プロフィール",
+        "category": "メディア",
+        "keywords": "仕事 職歴 プロフィール バッグ 名札 business profile",
         "recent": true
     }
 ];
